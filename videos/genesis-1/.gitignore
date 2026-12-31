@@ -1,0 +1,5 @@
+node_modules/
+out/
+# Regenerate with scripts/sound.py
+public/audio/effects.wav
+public/audio/music.wav
