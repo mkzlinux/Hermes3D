@@ -35,6 +35,9 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
 
+    // Standalone video projects with their own dependencies.
+    "videos/**",
+
     // Vendored third-party code (kept as-is; linting it adds noise).
     "src/lib/avatars/vendor/**",
   ]),

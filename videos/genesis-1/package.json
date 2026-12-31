@@ -1,0 +1,22 @@
+{
+  "name": "genesis-1-explainer",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts Genesis1 out/genesis-1.mp4 --crf=18"
+  },
+  "dependencies": {
+    "@fontsource/patrick-hand": "6.0.2",
+    "@remotion/cli": "4.0.553",
+    "@remotion/media": "4.0.553",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "5.9.3"
+  }
+}

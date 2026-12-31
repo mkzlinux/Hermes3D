@@ -1,0 +1,16 @@
+[
+  {"id":"hook","text":"How does the Bible begin?","gap":0.5},
+  {"id":"hook2","text":"With darkness, deep water, and a voice.","gap":0.25},
+  {"id":"begin","text":"In the beginning, God creates the heavens and the earth. But the earth is empty, and dark.","gap":0.6},
+  {"id":"d1a","text":"Day one. God says, let there be light!","gap":0.6},
+  {"id":"d1b","text":"And there is light.","gap":1.2},
+  {"id":"d2","text":"Day two. He splits the waters, and opens up the sky.","gap":0.9},
+  {"id":"d3","text":"Day three. Dry land rises, and plants begin to grow.","gap":0.9},
+  {"id":"form","text":"Three days of forming. Now, three days of filling.","gap":0.9},
+  {"id":"d4","text":"Day four. The sun, moon, and stars light up the heavens.","gap":0.7},
+  {"id":"d5","text":"Day five. Fish fill the seas, and birds fill the sky.","gap":0.9},
+  {"id":"d6a","text":"Day six. Animals fill the land.","gap":0.9},
+  {"id":"d6b","text":"Then God makes humans, male and female, in his own image.","gap":0.7},
+  {"id":"pattern","text":"See the pattern? One matches four. Two matches five. Three matches six.","gap":0.7},
+  {"id":"good","text":"God looks at everything he has made, and calls it, very good.","gap":0.6}
+]
