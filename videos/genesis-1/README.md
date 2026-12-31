@@ -19,4 +19,6 @@ python scripts/sound.py                            # effects.wav + music.wav
 
 Picture cues live in `CUE` (`src/scenes.tsx`) and the matching sound times in `scripts/sound.py`; adjust both if the timing moves.
 
+Created by `@tinomelchizedek`.
+
 Credits: narration by Kokoro-82M (Apache-2.0), voice `am_michael`; font Patrick Hand (OFL). Remotion has its own licence, which requires a paid company licence for larger for-profit organisations.

@@ -91,6 +91,21 @@ const Stage = () => {
   return <Finale />;
 };
 
+const CREDIT = "@tinomelchizedek";
+
+/** Corner handle throughout, moving to a larger centred credit at the end. */
+const Credit = () => {
+  const t = useT();
+  const corner = ease(t, 0.8, 1.3) * (1 - ease(t, 57.2, 57.5));
+  const dark = t < 15.3;
+  return (
+    <>
+      <g opacity={corner * 0.85}><Text x={70} y={1046} size={42} fill={dark ? "#f4efe2" : C.ink} anchor="start">{CREDIT}</Text></g>
+      <Pop at={57.5} x={W / 2} y={1040}><Text x={0} y={8} size={76}>{CREDIT}</Text></Pop>
+    </>
+  );
+};
+
 export const Film = () => {
   const frame = useCurrentFrame();
   const [handle] = useState(() => delayRender("Loading handwriting font"));
@@ -108,7 +123,7 @@ export const Film = () => {
           <feTurbulence type="fractalNoise" baseFrequency={0.014} numOctaves={2} seed={boil + 3} />
           <feDisplacementMap in="SourceGraphic" scale={7} xChannelSelector="R" yChannelSelector="G" />
         </filter>
-        <g filter="url(#hand)"><TimeContext.Provider value={frame / FPS}><Stage /></TimeContext.Provider></g>
+        <g filter="url(#hand)"><TimeContext.Provider value={frame / FPS}><Stage /><Credit /></TimeContext.Provider></g>
         <rect width={W} height={H} fill={C.paper} stroke="none" opacity={ease(frame / FPS, 59.4, 59.95)} />
       </svg>
     </AbsoluteFill>
